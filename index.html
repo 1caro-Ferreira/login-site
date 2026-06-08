@@ -6,19 +6,20 @@
 	<meta name="viewport" content="width=device-width, initial scale=1.0">
 	<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel="stylesheet">
 	<link rel="stylesheet" href="./assets/css/styles.css">
-	<title>J4RV1S.IA</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+	<title>Login - J4RV1S.IA</title>
 </head>
 <body>
 	<main class="container">
 		<form>
 			<h1>J4RV1S</h1>
 			<div class="input-box">
-				<input placeholder="Username" type="email">
+				<input type="text" placeholder="Username" id="User">
 				<i class="bx bxs-user"></i>
 			</div>
 			<div class="input-box">
-				<input placeholder="Password" type="password">
-				<i class="bx bxs-lock-alt"></i>
+				<input type="password" placeholder="Password" id="password">
+				<i class="bi bi-eye-fill" id="btn-senha" onclick="ShowPass()"></i>
 			</div>
 
 			<div class="remember-forgot">
@@ -29,12 +30,41 @@
 				<a href="#">Forgot Password?</a>
 			</div>
 
-			<button type="submit" class="login">Login</button>
+			<div class="login">
+			<input type="submit" value="Login" href="./assets/html/register.html">
+			<i onclick="logar()"></i>
+			</div>
 
 			<div class="register-link">
-				<p>Don't Have Password? <a href="file:///C:/Users/Icaro/Desktop/tela-login/assets/html/signin.html">Register</a></p>
+				<p>Don't Have Password?</p> <a href="./assets/html/register.html">Register</a>
 			</div>
 		</form>
 	</main>
+
+<script>
+
+function logar(){
+	var text = document.getElementById('User').value;
+	var password = document.getElementById('password').value;
+
+	if(email == "Icaro2105" && password == "Icaro2105") {
+		alert(Success);
+	}
+}
+
+function ShowPass(){
+	var inputPass = document.getElementById('password')
+	var btnshowpass = document.getElementById('btn-senha')
+
+	if (inputPass.type === 'password') {
+		inputPass.setAttribute('type','text')
+		btnshowpass.classList.replace('bi-eye-fill', 'bi-eye-slash-fill')
+	}
+	else {
+		inputPass.setAttribute('type','password')
+		btnshowpass.classList.replace('bi-eye-slash-fill', 'bi-eye-fill')
+	}
+}
+</script>
 </body>
 </html>
